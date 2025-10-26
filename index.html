@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How Long Have You Been Alive?</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <p id="top-quote"></p>
+        <h1>How Long Have You Been Alive?</h1>
+
+        <div id="input-section">
+            <p>Enter your date of birth:</p>
+            <input type="text" id="birthDate" placeholder="Select date..." />
+            <button id="startBtn">Start</button>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2 id="seconds">0</h2>
+            <p id="quote"></p>
+            <button id="resetBtn">Reset my life</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+</body>
+
+</html>
